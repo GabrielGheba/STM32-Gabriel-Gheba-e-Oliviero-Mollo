@@ -1,0 +1,4 @@
+../Src/PROJECT_LED.c:25:5:main	8	static
+../Src/PROJECT_LED.c:47:6:SystemClock_Config	64	static
+../Src/PROJECT_LED.c:67:13:MX_GPIO_Init	48	static
+../Src/PROJECT_LED.c:96:6:Error_Handler	8	static,ignoring_inline_asm
